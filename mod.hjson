@@ -1,8 +1,10 @@
-displayName: "Java Shenanigans"
-name: "javaShens"
-author: "SezoVK"
-main: "java.JavaShens"
-description: "Random java mod experiment"
-version: 1.0 BETA
-minGameVersion: 154.3
-java: true
+{
+    displayName: "Java Shenanigans"
+    name: "javaShens"
+    author: "SezoVK"
+    main: "java.JavaShens"
+    description: "Random java mod experiment"
+    version: 1.0 BETA
+    minGameVersion: 154.3
+    java: true
+}
